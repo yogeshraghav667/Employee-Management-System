@@ -8,7 +8,7 @@ import csv
 DB_CONFIG = {
     'host': 'localhost',
     'user': 'root',      # change to your DB user
-    'password': 'Munna123@',      # change to your DB password
+    'password': '',      # change to your DB password
     'database': 'ems'
 }
 APP_TITLE = 'Employee Management System - Tkinter (MySQL)'
